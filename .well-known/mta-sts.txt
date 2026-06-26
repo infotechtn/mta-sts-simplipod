@@ -1,0 +1,5 @@
+version: STSv1
+mode: enforce
+mx: d364547a.ess.barracudanetworks.com
+mx: d364547b.ess.barracudanetworks.com
+max_age: 86400
